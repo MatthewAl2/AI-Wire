@@ -1,40 +1,4 @@
 {
-  "ab5e1d380a43a759dfac0d9e102e80cc71d92b38": {
-    "id": "ab5e1d380a43a759dfac0d9e102e80cc71d92b38",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-11-29T15:36:00+00:00",
-    "requires_association": false,
-    "summary": "Rocket, an Indian coding platform backed by Accel and Salesforce Ventures, is shutting down after investors canceled a planned funding round.",
-    "importance": 4
-  },
-  "5dcff0e9fbf6b14e785406b4bf02a674c7f57493": {
-    "id": "5dcff0e9fbf6b14e785406b4bf02a674c7f57493",
-    "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-    "description": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-11-29T05:22:39+00:00",
-    "requires_association": false,
-    "summary": "LlamaIndex has released OCRia-nano-1, an 8.1M-parameter OCR model optimized for CPU processing, achieving a score of 59.2 on the ParseBench-2 benchmark.",
-    "importance": 4
-  },
-  "e32c8892af81b0b5f108b25a5adea0f9873d6934": {
-    "id": "e32c8892af81b0b5f108b25a5adea0f9873d6934",
-    "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-    "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 91 # Comments: 86",
-    "link": "https://pequalnp.com/pnp",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-11-29T13:43:04+00:00",
-    "requires_association": false,
-    "summary": "Researchers are crowdsourcing AI agents to solve the P equals NP problem, a long-standing challenge in computer science.",
-    "importance": 2
-  },
   "2ba6e89eb1d1bac71409c0110ccbfeadd8fe4a93": {
     "id": "2ba6e89eb1d1bac71409c0110ccbfeadd8fe4a93",
     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
@@ -167,30 +131,6 @@
     "summary": "Amazon launches AI-native Docs, Sheets, and Slides, integrating AI agents called Quick to enhance collaboration and productivity in cloud-based office tools.",
     "importance": 5
   },
-  "cc89761acfdce885492e74b379fd56d2350efeb6": {
-    "id": "cc89761acfdce885492e74b379fd56d2350efeb6",
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-11-29T21:54:57+00:00",
-    "requires_association": false,
-    "summary": "Two startups are developing wearable technology that integrates electronics directly onto the human eye and skin, such as smart contact lenses and bandages.",
-    "importance": 3
-  },
-  "bffeba8e8f5bd0a8e83f0504995422abe2d36115": {
-    "id": "bffeba8e8f5bd0a8e83f0504995422abe2d36115",
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-11-29T21:29:31+00:00",
-    "requires_association": false,
-    "summary": "A hedge fund manager used AI to secretly record his dates, raising concerns about the ethics of using technology to monitor personal relationships.",
-    "importance": 4
-  },
   "aee7a0c119df9bdc1356abb844aa209066a91e67": {
     "id": "aee7a0c119df9bdc1356abb844aa209066a91e67",
     "title": "Anthropic says its AI hasn’t broken current encryption standards",
@@ -274,18 +214,6 @@
     "requires_association": false,
     "summary": "Amazon has launched a suite of cloud-based office apps, Quick Docs, Quick Sheets, and Quick Slides, to challenge Microsoft 365 and Google Workspace.",
     "importance": 5
-  },
-  "5e8e56494bfe8152f7f4823284adc18de3795afb": {
-    "id": "5e8e56494bfe8152f7f4823284adc18de3795afb",
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "description": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-11-29T21:43:48+00:00",
-    "requires_association": false,
-    "summary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, facing questioning from multiple committees on Tuesday and Wednesday.",
-    "importance": 4
   },
   "5088db579484b243dfba3df9a63fc8a5aac9ca9b": {
     "id": "5088db579484b243dfba3df9a63fc8a5aac9ca9b",
@@ -4654,5 +4582,161 @@
     "requires_association": false,
     "summary": "Cekura has launched an Emotional Intelligence benchmark (CK-EQ) for voice AI, evaluating models' naturalness and emotional intelligence under real caller scenarios.",
     "importance": 3
+  },
+  "8f5741f38e6205223abdd7abd1fb552bf15f0728": {
+    "id": "8f5741f38e6205223abdd7abd1fb552bf15f0728",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-13T21:51:05+00:00",
+    "requires_association": false,
+    "summary": "Apple is reportedly planning to unveil a range of new products, including smart glasses and multiple iPhone models, in 2027.",
+    "importance": 5
+  },
+  "602f3ea3b04b68033d8417cda67156081c7c7622": {
+    "id": "602f3ea3b04b68033d8417cda67156081c7c7622",
+    "title": "Claude users’ biggest request is AI safety",
+    "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-13T19:33:17+00:00",
+    "requires_association": false,
+    "summary": "Anthropic conducted a survey of 490,074 users of its AI platform Claude and Claude Code, gathering insights on their experiences and desired outcomes.",
+    "importance": 5
+  },
+  "392619e752cb566f2999a268466b24cc081d1d38": {
+    "id": "392619e752cb566f2999a268466b24cc081d1d38",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-13T16:00:00+00:00",
+    "requires_association": false,
+    "summary": "AI-generated videos featuring Viking-inspired imagery are circulating online, raising concerns about their potential use in far-right propaganda and disinformation campaigns.",
+    "importance": 3
+  },
+  "4d64bf9561c2cf8dee62e9adcefa2690bf17fa57": {
+    "id": "4d64bf9561c2cf8dee62e9adcefa2690bf17fa57",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-13T15:00:00+00:00",
+    "requires_association": false,
+    "summary": "Researchers discovered that certain video games, such as Tetris, can be used to test and improve AI systems' ability to detect and defend against cyberattacks.",
+    "importance": 3
+  },
+  "cece2a20a76440a7b589bcfff631a53c6c968f80": {
+    "id": "cece2a20a76440a7b589bcfff631a53c6c968f80",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+    "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "source": "Wired AI",
+    "category": "news",
+    "published": "2026-12-13T11:30:00+00:00",
+    "requires_association": false,
+    "summary": "Google's Nano Banana 3 AI image model enables precise editing and manipulation of images, blurring the line between reality and digital enhancements.",
+    "importance": 4
+  },
+  "ffe58033dcf0ade9731b2dd0bfe21663c192a413": {
+    "id": "ffe58033dcf0ade9731b2dd0bfe21663c192a413",
+    "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+    "description": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost .",
+    "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+    "source": "MarkTechPost",
+    "category": "research",
+    "published": "2026-12-13T16:54:20+00:00",
+    "requires_association": false,
+    "summary": "Aleph Alpha has released Bienenelfe-Mini, an 11.9 billion parameter English-German multilingual model with 0.65 billion active parameters, available under Apache 2.0 license.",
+    "importance": 4
+  },
+  "760013eda01a6d4cd75df01b1d0110f09283b852": {
+    "id": "760013eda01a6d4cd75df01b1d0110f09283b852",
+    "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+    "description": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost .",
+    "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+    "source": "MarkTechPost",
+    "category": "research",
+    "published": "2026-12-13T11:27:32+00:00",
+    "requires_association": false,
+    "summary": "Large language models (LLMs) are trained in two phases: pretraining, which predicts the next token over vast amounts of text, and posttraining, which refines their performance.",
+    "importance": 3
+  },
+  "0cbb7db22e603cbd8ccb5875067790b72faebd22": {
+    "id": "0cbb7db22e603cbd8ccb5875067790b72faebd22",
+    "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+    "description": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
+    "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+    "source": "MarkTechPost",
+    "category": "research",
+    "published": "2026-12-13T10:25:40+00:00",
+    "requires_association": false,
+    "summary": "Google DeepMind has released AlphaFold Kinome, a model predicting serine/threonine kinase phosphorylation sites across six species, with 154.7 million predictions in the AlphaFold Database.",
+    "importance": 5
+  },
+  "6ef12e3cddce90706c8769758f574b866deea2e3": {
+    "id": "6ef12e3cddce90706c8769758f574b866deea2e3",
+    "title": "Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes",
+    "description": "We are witnessing a rapid LLM-driven transformation of the peer review system, whose texture our paper seeks to map at different scales, connecting it to broader questions of knowledge production: how does the use of LLMs transform practices of peer review and how do LLM-generated reviews impact epistemic power, epistemic diversity, and working conditions in peer review? Using the ICLR 2026 conference as a case study, our transdisciplinary and mixed-methods approach combines critical theoretical enquiry, a qualitative interview study with participants and a quantitative analysis of the entire peer review process available on OpenReview. Woven together following data feminist principles, our results show: 1) LLM use to be widespread and affecting almost every aspect of reviewing, from writing support to understanding and verifying correctness, but also that practices are still emerging and characterised by contradictions; 2) that intensification of LLM use in peer review poses a risk of monopolising epistemic power in the few companies that provide their infrastructure, with LLM-generated reviews giving significantly higher reviewer scores; 3) a collapse of semantic variability in LLM-generated reviews, together with a shift towards technocratic language focused on benchmarking and less on understanding, leads to a loss of epistemic diversity; and 4) that LLM-generated reviews create a higher workload for authors, while at the same time leading to reduced engagement in the dis",
+    "link": "https://arxiv.org/abs/2612.18410v1",
+    "source": "arXiv",
+    "category": "research",
+    "published": "2026-12-11T12:13:14+00:00",
+    "requires_association": true,
+    "summary": "Researchers analyzed ICLR 2026 data to find that widespread use of large language models in peer review is reshaping knowledge politics, with both benefits and drawbacks.",
+    "importance": 3
+  },
+  "1a4e79a5012fd16299b10883fc68e44839ddcf50": {
+    "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
+    "title": "Young viewers are losing interest in AI-made content",
+    "description": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 151 # Comments: 147",
+    "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-14T01:37:28+00:00",
+    "requires_association": false,
+    "summary": "A recent report found that young viewers are rapidly losing interest in AI-generated content, a trend that could impact the future of children's media.",
+    "importance": 2
+  },
+  "d80592ee5eb63a912948c31122530b44273af594": {
+    "id": "d80592ee5eb63a912948c31122530b44273af594",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "description": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 372 # Comments: 247",
+    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-13T19:06:06+00:00",
+    "requires_association": false,
+    "summary": "A large language model generates the equivalent of the public internet every 15 days, according to a study analyzing its output.",
+    "importance": 2
+  },
+  "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5": {
+    "id": "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5",
+    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+    "description": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 92 # Comments: 60",
+    "link": "https://www.air.security/blog-posts/ai-hulud",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-13T18:47:49+00:00",
+    "requires_association": false,
+    "summary": "A live, malicious AI campaign known as \"AI Hulud\" is spreading, targeting AI agents and potentially causing harm to machine learning systems.",
+    "importance": 2
+  },
+  "42116994348513f68110b91802da3e6c91bb6761": {
+    "id": "42116994348513f68110b91802da3e6c91bb6761",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "description": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 479 # Comments: 164",
+    "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-12T21:18:38+00:00",
+    "requires_association": false,
+    "summary": "An AI agent successfully cracked HDMI's HDCP 2.x encryption using private keys from 303 different monitor models, potentially exposing widespread security vulnerabilities.",
+    "importance": 2
   }
 }
