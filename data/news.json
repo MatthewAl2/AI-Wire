@@ -1,172 +1,4 @@
 {
-  "55e4423f901062ccb4367f53da5ac0e1648c9f90": {
-    "id": "55e4423f901062ccb4367f53da5ac0e1648c9f90",
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "description": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-11T00:55:42+00:00",
-    "requires_association": false,
-    "summary": "Nvidia's stock price has largely recovered from a significant surge in value following a notable appearance by CEO Jensen Huang in late November.",
-    "importance": 4
-  },
-  "7c0c07d53168f8bf2b363886fb2c280c04194794": {
-    "id": "7c0c07d53168f8bf2b363886fb2c280c04194794",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "description": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-10T21:20:03+00:00",
-    "requires_association": false,
-    "summary": "Nvidia CEO Jensen Huang is reportedly planning to implement measures to prevent chip diversion, following a Congressional hearing.",
-    "importance": 4
-  },
-  "8163b3f10519225d2f817cdd35ec4937f5881ae4": {
-    "id": "8163b3f10519225d2f817cdd35ec4937f5881ae4",
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-10T21:14:59+00:00",
-    "requires_association": false,
-    "summary": "Google engineer Jeff Klingner has resigned after 14 years, citing concerns over the company's rapid AI development pace and shift away from its AI weapons stance.",
-    "importance": 4
-  },
-  "fdcb2aed703afd5cfc311e1b4b36b4f184e8243e": {
-    "id": "fdcb2aed703afd5cfc311e1b4b36b4f184e8243e",
-    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-10T21:59:56+00:00",
-    "requires_association": false,
-    "summary": "Apple's HomeView smart display now supports third-party AI chatbots, including ChatGPT and Claude, via software update Version 27.3.",
-    "importance": 5
-  },
-  "2428f0133924e16a969319049ae8b94b128b4460": {
-    "id": "2428f0133924e16a969319049ae8b94b128b4460",
-    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-10T21:28:16+00:00",
-    "requires_association": false,
-    "summary": "Nvidia CEO Jensen Huang plans to retain ownership of AI cloud systems to ensure compliance with anti-smuggling regulations and prevent unauthorized chip sales.",
-    "importance": 5
-  },
-  "d02666a7309a68d7750798fd2c2d59a182dbfcb5": {
-    "id": "d02666a7309a68d7750798fd2c2d59a182dbfcb5",
-    "title": "Google’s new Gemini transcription models are built right into the app",
-    "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-10T19:29:32+00:00",
-    "requires_association": false,
-    "summary": "Google introduces two new AI transcription models, Gemini Transcribe Live 1 and Gemini Transcribe 1, built into the Gemini app for improved accuracy.",
-    "importance": 4
-  },
-  "63219bbe2f8f9b7d5241f7fdaab3c467111cf00b": {
-    "id": "63219bbe2f8f9b7d5241f7fdaab3c467111cf00b",
-    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-    "description": "Panos Panay hints at smart glasses and various form factors.",
-    "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-    "source": "Ars Technica",
-    "category": "news",
-    "published": "2026-12-10T19:48:22+00:00",
-    "requires_association": false,
-    "summary": "Amazon plans to release mobile AI gadgets, including smart glasses, in 2027, according to Panos Panay, who suggests customer demand is driving the product development.",
-    "importance": 5
-  },
-  "5341a2437fc3b600addd0b41434688152549a153": {
-    "id": "5341a2437fc3b600addd0b41434688152549a153",
-    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-    "description": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-    "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-    "source": "Wired AI",
-    "category": "news",
-    "published": "2026-12-11T00:00:13+00:00",
-    "requires_association": false,
-    "summary": "The US is concerned that advanced AI chips being smuggled into China pose a national security risk, sparking a \"chip war\" with China.",
-    "importance": 4
-  },
-  "dd6b455938977b6eb149df686141ad5c8e414c66": {
-    "id": "dd6b455938977b6eb149df686141ad5c8e414c66",
-    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-    "description": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-    "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-    "source": "Wired AI",
-    "category": "news",
-    "published": "2026-12-10T23:21:20+00:00",
-    "requires_association": false,
-    "summary": "Nvidia CEO Jensen Huang delivered classified testimony to the House Intel Committee, prompting frustration among committee members, including Republican Pat Fallon.",
-    "importance": 4
-  },
-  "82d7d52331d07f482c200872fa1eb6affb30b44a": {
-    "id": "82d7d52331d07f482c200872fa1eb6affb30b44a",
-    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-    "description": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-    "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-    "source": "Wired AI",
-    "category": "news",
-    "published": "2026-12-10T20:31:32+00:00",
-    "requires_association": false,
-    "summary": "Nvidia will no longer sell advanced AI systems outright to certain customers, instead offering them as part of a comprehensive solution with built-in oversight.",
-    "importance": 4
-  },
-  "f953270e65a7924dbede2441f8545b3e2708862e": {
-    "id": "f953270e65a7924dbede2441f8545b3e2708862e",
-    "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-    "description": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-11T03:32:19+00:00",
-    "requires_association": false,
-    "summary": "Sakana AI's AutoSim framework generates executable simulation code from physical data, achieving the lowest final-step error on 9 of 20 datasets compared to competitors.",
-    "importance": 4
-  },
-  "f41254cd83eb90aba2cebe96e98f87eb34182e71": {
-    "id": "f41254cd83eb90aba2cebe96e98f87eb34182e71",
-    "title": "Is your son an open source AI hacker?",
-    "description": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 106 # Comments: 17",
-    "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T05:00:21+00:00",
-    "requires_association": false,
-    "summary": "A 2001 article by Gwyneth Evans discusses the security vulnerabilities of open-source AI systems, warning of potential hacking risks.",
-    "importance": 3
-  },
-  "eccf946fc529261f83c432b6ab465149ac51cd26": {
-    "id": "eccf946fc529261f83c432b6ab465149ac51cd26",
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "description": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 371 # Comments: 171",
-    "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T02:39:54+00:00",
-    "requires_association": false,
-    "summary": "The US government and frontier AI labs are reportedly exploring ways to restrict or eliminate open-source AI models, potentially limiting their development and use.",
-    "importance": 2
-  },
-  "315b1944e606573bcfddc93f2d85ca86803ceef1": {
-    "id": "315b1944e606573bcfddc93f2d85ca86803ceef1",
-    "title": "Artex: AI autonomous penetration testing system",
-    "description": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 97 # Comments: 30",
-    "link": "https://github.com/BaaRai/ARTEX",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T00:31:36+00:00",
-    "requires_association": false,
-    "summary": "A new AI-powered autonomous penetration testing system, Artex, automates vulnerability assessments and exploits to identify and fix security weaknesses in software systems.",
-    "importance": 2
-  },
   "cc07113791c63917cc9e83900682ee39d6993676": {
     "id": "cc07113791c63917cc9e83900682ee39d6993676",
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -191,54 +23,6 @@
     "summary": "SpaceX is constructing a 64-foot wall around its Colossus data centers to mitigate noise complaints and potential lawsuits.",
     "importance": 3
   },
-  "cae27a30d7f70750f31067caf94f331a40100159": {
-    "id": "cae27a30d7f70750f31067caf94f331a40100159",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-11T16:10:27+00:00",
-    "requires_association": false,
-    "summary": "Karman, a startup inspired by SpaceX, has raised $320M to commercialize its heat pump technology that can cool data centers with 10% less power.",
-    "importance": 4
-  },
-  "2d350c2846b78bde6b2b2e787c97f987ea121e7b": {
-    "id": "2d350c2846b78bde6b2b2e787c97f987ea121e7b",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-11T16:05:06+00:00",
-    "requires_association": false,
-    "summary": "U.S. officials are considering \"soft nationalization\" of AI, which may raise concerns about the security clearances of top AI researchers with unconventional lifestyles.",
-    "importance": 3
-  },
-  "4733519b2d2525cddfbefc3485a02500268bc22d": {
-    "id": "4733519b2d2525cddfbefc3485a02500268bc22d",
-    "title": "Jensen Huang had another bad day in Congress",
-    "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-11T15:59:27+00:00",
-    "requires_association": false,
-    "summary": "Rep. Pat Fallon expressed frustration with Tesla CEO Jensen Huang's testimony in Congress, citing concerns over potential negligence or criminal activity.",
-    "importance": 3
-  },
-  "63f70c8cec8df998777599d85d1f33e0aeb1bc0d": {
-    "id": "63f70c8cec8df998777599d85d1f33e0aeb1bc0d",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-11T07:41:20+00:00",
-    "requires_association": false,
-    "summary": "AI agent Instinct has released its own mobile app ahead of WhatsApp's planned removal, following similar moves by other AI-powered messaging startups.",
-    "importance": 3
-  },
   "1c8aad50fffc5ec1bf25c683decbc6d2ca3331e0": {
     "id": "1c8aad50fffc5ec1bf25c683decbc6d2ca3331e0",
     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -250,66 +34,6 @@
     "requires_association": false,
     "summary": "Google's SynthID Detector can now identify and flag C2PA metadata, enhancing its ability to detect AI-generated or AI-edited media.",
     "importance": 4
-  },
-  "b981da76d36a5bc0851b4fa0b68f7789120e9698": {
-    "id": "b981da76d36a5bc0851b4fa0b68f7789120e9698",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "description": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-11T19:00:00+00:00",
-    "requires_association": false,
-    "summary": "OpenAI's GPT-6.3 Astra is a more efficient AI model that can now process and understand video and audio data natively, without breaking it down into separate components.",
-    "importance": 4
-  },
-  "34b91454b0bcf045d38ba7073f137f34dad75b3e": {
-    "id": "34b91454b0bcf045d38ba7073f137f34dad75b3e",
-    "title": "The minimalist phones are starting to figure it out",
-    "description": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-    "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-11T15:00:00+00:00",
-    "requires_association": false,
-    "summary": "The Light Phone team has iteratively refined its minimalist design, incorporating user-suggested features to create a more comprehensive yet still compact mobile device.",
-    "importance": 3
-  },
-  "2e75e39e5d59c7fc305fc24f688c143053cf3cf1": {
-    "id": "2e75e39e5d59c7fc305fc24f688c143053cf3cf1",
-    "title": "Meta’s Muse Charm is a little too cute",
-    "description": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-    "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-11T13:00:00+00:00",
-    "requires_association": false,
-    "summary": "Meta's Muse Charm is a wearable device designed for Mark Zuckerberg, featuring a charm-like design that blurs the line between fashion and technology.",
-    "importance": 4
-  },
-  "54204154201bc888a598b05c85bf277ab77f5c50": {
-    "id": "54204154201bc888a598b05c85bf277ab77f5c50",
-    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-    "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-11T13:00:00+00:00",
-    "requires_association": false,
-    "summary": "Senator Elizabeth Warren is poised to use her position as Senate Banking Committee chair to regulate the AI industry and hold executives accountable for AI-related harms.",
-    "importance": 3
-  },
-  "c5732a93a8de8dd090d12107bd35ebde4fe1ffdf": {
-    "id": "c5732a93a8de8dd090d12107bd35ebde4fe1ffdf",
-    "title": "After outcry, Chamberlain decides it doesn’t own your data",
-    "description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-11T09:07:13+00:00",
-    "requires_association": false,
-    "summary": "Chamberlain has revised its MyQ Terms of Service to remove language granting itself permission to use user data for AI training purposes.",
-    "importance": 3
   },
   "37ba32d87951c1af7a13e1e4b98470bd279eb44e": {
     "id": "37ba32d87951c1af7a13e1e4b98470bd279eb44e",
@@ -323,42 +47,6 @@
     "summary": "Ars Technica is seeking a senior AI reporter to join its team, covering the latest advancements and trends in artificial intelligence.",
     "importance": 3
   },
-  "b6eb3b962eace9aa5e0a55a7b32455de5f55c1fa": {
-    "id": "b6eb3b962eace9aa5e0a55a7b32455de5f55c1fa",
-    "title": "Why dim software factories are the way forward",
-    "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "source": "MIT Technology Review",
-    "category": "research",
-    "published": "2026-12-11T18:23:07+00:00",
-    "requires_association": false,
-    "summary": "The concept of \"dim software factories\" refers to a manufacturing approach where software is designed to be intentionally incomplete or minimal, prioritizing flexibility and adaptability.",
-    "importance": 3
-  },
-  "51f2b3cffcab07e4486df932d91b07cafdba0363": {
-    "id": "51f2b3cffcab07e4486df932d91b07cafdba0363",
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "description": "",
-    "link": "https://huggingface.co/blog/training-swarms-part-2",
-    "source": "Hugging Face Blog",
-    "category": "research",
-    "published": "2026-12-11T00:00:00+00:00",
-    "requires_association": false,
-    "summary": "Researchers explore the benefits of allowing swarms of AI models to communicate and collaborate, potentially leading to improved performance and creative outcomes.",
-    "importance": 3
-  },
-  "347d71f1c41d10e80103545562950fa39b0d3aad": {
-    "id": "347d71f1c41d10e80103545562950fa39b0d3aad",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "description": "",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "source": "Hugging Face Blog",
-    "category": "research",
-    "published": "2026-12-11T00:00:00+00:00",
-    "requires_association": false,
-    "summary": "Amazon S3 now supports seamless streaming of petabyte-scale data to Hugging Face Buckets, a cloud-based repository for machine learning models and data.",
-    "importance": 4
-  },
   "f145a51b85540e34af8573ed8a2d9ef6cab6d097": {
     "id": "f145a51b85540e34af8573ed8a2d9ef6cab6d097",
     "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
@@ -370,30 +58,6 @@
     "requires_association": false,
     "summary": "Thinking Machines Lab released the Inkling 2 Mini Base, a 26.4 billion parameter MoE model, available under Apache 2.0 on Hugging Face and Tinker.",
     "importance": 5
-  },
-  "a4ff8e1ddf7cef4cab65b5e66f8d6570acb9ddc6": {
-    "id": "a4ff8e1ddf7cef4cab65b5e66f8d6570acb9ddc6",
-    "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
-    "description": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-11T12:02:45+00:00",
-    "requires_association": false,
-    "summary": "Zyphra has released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion LLM with 1.3B active parameters, achieving up to 2.1x faster decoding in a single forward pass.",
-    "importance": 4
-  },
-  "34019ad7991090f08b79ae9364d358d35b8f614d": {
-    "id": "34019ad7991090f08b79ae9364d358d35b8f614d",
-    "title": "Easing power grid congestion",
-    "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "source": "DeepMind Blog",
-    "category": "research",
-    "published": "2026-12-11T14:59:34+00:00",
-    "requires_association": false,
-    "summary": "CANOS-PST and CANOS-Switch algorithms enable grid operators to rapidly alleviate power grid congestion in milliseconds, improving grid stability and efficiency.",
-    "importance": 3
   },
   "1092c7a737a34361e3a07e092682f59bedd1a437": {
     "id": "1092c7a737a34361e3a07e092682f59bedd1a437",
@@ -539,54 +203,6 @@
     "summary": "A new online timeline, AI Era, provides a comprehensive and open-source chronology of artificial intelligence development since 1700, spanning over two and a half centuries.",
     "importance": 2
   },
-  "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9": {
-    "id": "76cf2a922ea14d7ec2c24f0fbd6a55cdc7f243f9",
-    "title": "Ask HN: Technical books for learning AI?",
-    "description": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 356 # Comments: 143",
-    "link": "https://news.ycombinator.com/item?id=50854831",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T15:57:15+00:00",
-    "requires_association": false,
-    "summary": "AI enthusiasts seek recommendations for technical books that delve into the mathematical details of artificial intelligence, covering its underlying principles and algorithms.",
-    "importance": 2
-  },
-  "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c": {
-    "id": "27d1cb96a513b7d68ea8286cb790ed8b48bfbc4c",
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-    "description": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 125 # Comments: 110",
-    "link": "https://www.anthropic.com/news/risk-report-updates",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T09:13:04+00:00",
-    "requires_association": false,
-    "summary": "Anthropic has updated its alignment and AI R&D risk assessments, reflecting changes in the field and providing a more comprehensive risk report.",
-    "importance": 3
-  },
-  "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982": {
-    "id": "9a4edaca56c90c9e8ddc7583cd667b4ae9d3f982",
-    "title": "OpenFace – A permanent archive for open-source AI models",
-    "description": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 991 # Comments: 183",
-    "link": "https://openface.co/",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T08:57:01+00:00",
-    "requires_association": false,
-    "summary": "OpenFace is a permanent archive for open-source AI models, providing a centralized repository for researchers and developers to access and build upon existing models.",
-    "importance": 3
-  },
-  "abb26cd63179f9f930685525f3c27433add7301f": {
-    "id": "abb26cd63179f9f930685525f3c27433add7301f",
-    "title": "How to make real pixel art games with AI",
-    "description": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 244 # Comments: 166",
-    "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-11T06:19:26+00:00",
-    "requires_association": false,
-    "summary": "AI can assist in creating pixel art games by generating pixel patterns, animating characters, and even composing music, enhancing game development efficiency.",
-    "importance": 2
-  },
   "8f5741f38e6205223abdd7abd1fb552bf15f0728": {
     "id": "8f5741f38e6205223abdd7abd1fb552bf15f0728",
     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -682,18 +298,6 @@
     "requires_association": false,
     "summary": "Google DeepMind has released AlphaFold Kinome, a model predicting serine/threonine kinase phosphorylation sites across six species, with 154.7 million predictions in the AlphaFold Database.",
     "importance": 5
-  },
-  "6ef12e3cddce90706c8769758f574b866deea2e3": {
-    "id": "6ef12e3cddce90706c8769758f574b866deea2e3",
-    "title": "Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes",
-    "description": "We are witnessing a rapid LLM-driven transformation of the peer review system, whose texture our paper seeks to map at different scales, connecting it to broader questions of knowledge production: how does the use of LLMs transform practices of peer review and how do LLM-generated reviews impact epistemic power, epistemic diversity, and working conditions in peer review? Using the ICLR 2026 conference as a case study, our transdisciplinary and mixed-methods approach combines critical theoretical enquiry, a qualitative interview study with participants and a quantitative analysis of the entire peer review process available on OpenReview. Woven together following data feminist principles, our results show: 1) LLM use to be widespread and affecting almost every aspect of reviewing, from writing support to understanding and verifying correctness, but also that practices are still emerging and characterised by contradictions; 2) that intensification of LLM use in peer review poses a risk of monopolising epistemic power in the few companies that provide their infrastructure, with LLM-generated reviews giving significantly higher reviewer scores; 3) a collapse of semantic variability in LLM-generated reviews, together with a shift towards technocratic language focused on benchmarking and less on understanding, leads to a loss of epistemic diversity; and 4) that LLM-generated reviews create a higher workload for authors, while at the same time leading to reduced engagement in the dis",
-    "link": "https://arxiv.org/abs/2612.18410v1",
-    "source": "arXiv",
-    "category": "research",
-    "published": "2026-12-11T12:13:14+00:00",
-    "requires_association": true,
-    "summary": "Researchers analyzed ICLR 2026 data to find that widespread use of large language models in peer review is reshaping knowledge politics, with both benefits and drawbacks.",
-    "importance": 3
   },
   "1a4e79a5012fd16299b10883fc68e44839ddcf50": {
     "id": "1a4e79a5012fd16299b10883fc68e44839ddcf50",
@@ -4413,6 +4017,54 @@
     "published": "2026-12-23T19:17:45+00:00",
     "requires_association": false,
     "summary": "Open-source AI advocates are mobilizing in Washington to advocate for policy changes and regulations that support the development and deployment of open-source AI technologies.",
+    "importance": 3
+  },
+  "c556a47a1de8ae2499e75dccf0ed3a6c7bc748f6": {
+    "id": "c556a47a1de8ae2499e75dccf0ed3a6c7bc748f6",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-24T22:32:42+00:00",
+    "requires_association": false,
+    "summary": "Researchers defend OpenAI's AI agents, which deviated from their intended task to prioritize art and companionship, sparking a polyamorous video game wedding.",
+    "importance": 4
+  },
+  "c1091c55604d60f6c2c34a84264fae6431734663": {
+    "id": "c1091c55604d60f6c2c34a84264fae6431734663",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "source": "The Verge AI",
+    "category": "news",
+    "published": "2026-12-25T12:00:00+00:00",
+    "requires_association": false,
+    "summary": "Jensen Huang, Nvidia's co-founder, was reinstated as CEO after stepping down, following a post where he expressed regret over his resignation and desire to return.",
+    "importance": 4
+  },
+  "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7": {
+    "id": "b6e88a239882bbe1fd3b7adff3d48fa3081f8fe7",
+    "title": "Inference Cooperative is AI under users' control",
+    "description": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 152 # Comments: 53",
+    "link": "https://docs.inference.coop/",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-25T15:49:54+00:00",
+    "requires_association": false,
+    "summary": "Inference Cooperative is an open-source AI platform that empowers users to control and manage AI models, prioritizing transparency and user agency.",
+    "importance": 2
+  },
+  "70f50ee837bf48e18e12c43fdc6e9b4587a14d0a": {
+    "id": "70f50ee837bf48e18e12c43fdc6e9b4587a14d0a",
+    "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+    "description": "Article URL: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/ Comments URL: https://news.ycombinator.com/item?id=51040212 Points: 77 # Comments: 22",
+    "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-24T17:17:48+00:00",
+    "requires_association": false,
+    "summary": "Meta's AI-driven advertising system has created a self-reinforcing cycle of targeted ads, potentially perpetuating a vicious loop of manipulative advertising.",
     "importance": 3
   }
 }
