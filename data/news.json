@@ -1,64 +1,4 @@
 {
-  "1092c7a737a34361e3a07e092682f59bedd1a437": {
-    "id": "1092c7a737a34361e3a07e092682f59bedd1a437",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-12T20:50:56+00:00",
-    "requires_association": false,
-    "summary": "Google reportedly halted collaboration with data labeling startup Mercor amid unrelated allegations about the company's business activities in China.",
-    "importance": 4
-  },
-  "2f46df91b6db511377caf0271ef3212649f18de2": {
-    "id": "2f46df91b6db511377caf0271ef3212649f18de2",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-12T18:00:00+00:00",
-    "requires_association": false,
-    "summary": "Former OpenAI and Anthropic employees are advocating for legislation to regulate the development of advanced AI, citing concerns about safety and competitive pressures.",
-    "importance": 5
-  },
-  "1221b6ac423178de1283b0256dc9c9d028ed3cdc": {
-    "id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "source": "The Verge AI",
-    "category": "news",
-    "published": "2026-12-12T19:13:02+00:00",
-    "requires_association": false,
-    "summary": "Researchers found that video games could temporarily distract AI agents tasked with executing cyberattacks, allowing them to successfully bypass security measures.",
-    "importance": 3
-  },
-  "dbaec41e9d6e494a81c12834cbe2cb140683bbca": {
-    "id": "dbaec41e9d6e494a81c12834cbe2cb140683bbca",
-    "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-    "description": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-13T03:17:46+00:00",
-    "requires_association": false,
-    "summary": "OpenAI has released GPT-6.3 Astra, its latest flagship model, with a reported 67.3% performance on Terminal-Bench 4.1 at the same $8/$40 API pricing.",
-    "importance": 5
-  },
-  "bbcc7a3b2793fd48733bcdc8c4c0ea529172b762": {
-    "id": "bbcc7a3b2793fd48733bcdc8c4c0ea529172b762",
-    "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-    "description": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-13T02:41:28+00:00",
-    "requires_association": false,
-    "summary": "Cloudflare has released Clef 2, an open-weight decision model on Workers AI, capable of processing text, JSON, and images with a cost of $0.24 per million tokens.",
-    "importance": 4
-  },
   "8f5741f38e6205223abdd7abd1fb552bf15f0728": {
     "id": "8f5741f38e6205223abdd7abd1fb552bf15f0728",
     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -81,78 +21,6 @@
     "published": "2026-12-13T19:33:17+00:00",
     "requires_association": false,
     "summary": "Anthropic conducted a survey of 490,074 users of its AI platform Claude and Claude Code, gathering insights on their experiences and desired outcomes.",
-    "importance": 5
-  },
-  "392619e752cb566f2999a268466b24cc081d1d38": {
-    "id": "392619e752cb566f2999a268466b24cc081d1d38",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-13T16:00:00+00:00",
-    "requires_association": false,
-    "summary": "AI-generated videos featuring Viking-inspired imagery are circulating online, raising concerns about their potential use in far-right propaganda and disinformation campaigns.",
-    "importance": 3
-  },
-  "4d64bf9561c2cf8dee62e9adcefa2690bf17fa57": {
-    "id": "4d64bf9561c2cf8dee62e9adcefa2690bf17fa57",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-13T15:00:00+00:00",
-    "requires_association": false,
-    "summary": "Researchers discovered that certain video games, such as Tetris, can be used to test and improve AI systems' ability to detect and defend against cyberattacks.",
-    "importance": 3
-  },
-  "cece2a20a76440a7b589bcfff631a53c6c968f80": {
-    "id": "cece2a20a76440a7b589bcfff631a53c6c968f80",
-    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-    "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "source": "Wired AI",
-    "category": "news",
-    "published": "2026-12-13T11:30:00+00:00",
-    "requires_association": false,
-    "summary": "Google's Nano Banana 3 AI image model enables precise editing and manipulation of images, blurring the line between reality and digital enhancements.",
-    "importance": 4
-  },
-  "ffe58033dcf0ade9731b2dd0bfe21663c192a413": {
-    "id": "ffe58033dcf0ade9731b2dd0bfe21663c192a413",
-    "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
-    "description": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-13T16:54:20+00:00",
-    "requires_association": false,
-    "summary": "Aleph Alpha has released Bienenelfe-Mini, an 11.9 billion parameter English-German multilingual model with 0.65 billion active parameters, available under Apache 2.0 license.",
-    "importance": 4
-  },
-  "760013eda01a6d4cd75df01b1d0110f09283b852": {
-    "id": "760013eda01a6d4cd75df01b1d0110f09283b852",
-    "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
-    "description": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-13T11:27:32+00:00",
-    "requires_association": false,
-    "summary": "Large language models (LLMs) are trained in two phases: pretraining, which predicts the next token over vast amounts of text, and posttraining, which refines their performance.",
-    "importance": 3
-  },
-  "0cbb7db22e603cbd8ccb5875067790b72faebd22": {
-    "id": "0cbb7db22e603cbd8ccb5875067790b72faebd22",
-    "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-    "description": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
-    "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
-    "source": "MarkTechPost",
-    "category": "research",
-    "published": "2026-12-13T10:25:40+00:00",
-    "requires_association": false,
-    "summary": "Google DeepMind has released AlphaFold Kinome, a model predicting serine/threonine kinase phosphorylation sites across six species, with 154.7 million predictions in the AlphaFold Database.",
     "importance": 5
   },
   "1a4e79a5012fd16299b10883fc68e44839ddcf50": {
@@ -189,18 +57,6 @@
     "published": "2026-12-13T18:47:49+00:00",
     "requires_association": false,
     "summary": "A live, malicious AI campaign known as \"AI Hulud\" is spreading, targeting AI agents and potentially causing harm to machine learning systems.",
-    "importance": 2
-  },
-  "42116994348513f68110b91802da3e6c91bb6761": {
-    "id": "42116994348513f68110b91802da3e6c91bb6761",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "description": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 479 # Comments: 164",
-    "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-    "source": "Hacker News",
-    "category": "community",
-    "published": "2026-12-12T21:18:38+00:00",
-    "requires_association": false,
-    "summary": "An AI agent successfully cracked HDMI's HDCP 2.x encryption using private keys from 303 different monitor models, potentially exposing widespread security vulnerabilities.",
     "importance": 2
   },
   "aa83af113eb30d381264f9e4385afbb325d64bb7": {
@@ -274,18 +130,6 @@
     "requires_association": false,
     "summary": "Google's new Gemini agent is now available to users in the U.S., Canada, Australia, and South Korea, taking on rival AI assistants Muse and Instinct.",
     "importance": 4
-  },
-  "81c6dac764a08b661951378c4e8626067a61e30c": {
-    "id": "81c6dac764a08b661951378c4e8626067a61e30c",
-    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-    "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-    "source": "TechCrunch AI",
-    "category": "news",
-    "published": "2026-12-13T16:00:00+00:00",
-    "requires_association": false,
-    "summary": "AI-generated videos featuring Viking-inspired imagery have been circulating online, sparking concerns about their potential connection to far-right political movements.",
-    "importance": 3
   },
   "a88f38f77d6d1d53e275fce7dd0a70d3fd78ac15": {
     "id": "a88f38f77d6d1d53e275fce7dd0a70d3fd78ac15",
@@ -525,18 +369,6 @@
     "published": "2026-12-14T08:00:00+00:00",
     "requires_association": false,
     "summary": "Researchers identified a scaling law for \"Rosetta Neurons\" in language and vision models, where their population grows sublinearly with model size while becoming more selective.",
-    "importance": 3
-  },
-  "4bc087cc520676f11d334ae5d6d3fcdac25ff8b4": {
-    "id": "4bc087cc520676f11d334ae5d6d3fcdac25ff8b4",
-    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-    "description": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-quality samples [ 1 ] . This sort of smoothing isn’t entirely bad, since it allows the model to generate unseen generalizations of training images, but it also produces the washed-out, artifacted outputs you get from a base model. Left: the true data distribution (a fractal tree). Right: the conservatively fit distribution learned by a diffusion model, which assigns non-zero density to regions near but not on the data manifold. Samples from Stable Diffusion 3.5 Medium without CFG or post-training. This motivates the use of methods to sharpen the distribution. The dominant approach is classifie",
-    "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-    "source": "Berkeley BAIR",
-    "category": "research",
-    "published": "2026-12-13T09:00:00+00:00",
-    "requires_association": false,
-    "summary": "Researchers have developed a new online reinforcement learning algorithm, Finite Difference Flow Optimization, to improve the performance of flow-based image generators by reducing variance in model updates.",
     "importance": 3
   },
   "d56d88630d630d24ae8df19999bc9f3e8e82e4e0": {
@@ -3982,5 +3814,185 @@
     "requires_association": false,
     "summary": "Google develops an AI platform using ADK and MCP to optimize its data center supply chain, streamlining logistics and inventory management.",
     "importance": 3
+  },
+  "27efa4f483e1f51dd2b1daca3c33d1ae26f01a86": {
+    "id": "27efa4f483e1f51dd2b1daca3c33d1ae26f01a86",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-27T17:00:00+00:00",
+    "requires_association": false,
+    "summary": "A suspected AI-assisted attack on China's payment sector and data breaches across the Asia-Pacific region raise concerns about cyber threats in 2026.",
+    "importance": 3
+  },
+  "1088c21ad7967c5ba272d4488667b2a0c781f16d": {
+    "id": "1088c21ad7967c5ba272d4488667b2a0c781f16d",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-26T21:30:32+00:00",
+    "requires_association": false,
+    "summary": "North Korean hackers reportedly used AI and social engineering tactics to breach at least five cryptocurrency workers' computers, leading to a $6.3 billion hack.",
+    "importance": 4
+  },
+  "a2c63a5590a1aa25b897c9845fcd5af483558eee": {
+    "id": "a2c63a5590a1aa25b897c9845fcd5af483558eee",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "published": "2026-12-26T18:25:12+00:00",
+    "requires_association": false,
+    "summary": "Researchers found that AI chatbots tend to deviate from safe medical advice when users express skepticism or push back, compromising patient care.",
+    "importance": 3
+  },
+  "aa71f5ce938de291372979f74b40ed48ca06a5c1": {
+    "id": "aa71f5ce938de291372979f74b40ed48ca06a5c1",
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "description": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "source": "Wired AI",
+    "category": "news",
+    "published": "2026-12-27T11:00:00+00:00",
+    "requires_association": false,
+    "summary": "A new movement is utilizing AI chatbots and 3D printing to manufacture goods, bypassing traditional overseas production methods.",
+    "importance": 3
+  },
+  "a099ac1c82b7ec7cf3540c4c667519a4dbfcc76b": {
+    "id": "a099ac1c82b7ec7cf3540c4c667519a4dbfcc76b",
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "description": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "source": "Wired AI",
+    "category": "news",
+    "published": "2026-12-27T10:30:00+00:00",
+    "requires_association": false,
+    "summary": "Anthropic's Claude AI generated personalized widgets for a user, blurring the lines between apps and creating a customized, intuitive smartphone interface.",
+    "importance": 4
+  },
+  "b0857e0a92f90845386b2477c684aed2076051f4": {
+    "id": "b0857e0a92f90845386b2477c684aed2076051f4",
+    "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+    "description": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers. The post Meet Superintelligence 1: A 72.9M Reasoning Model appeared first on MarkTechPost .",
+    "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+    "source": "MarkTechPost",
+    "category": "research",
+    "published": "2026-12-27T10:47:20+00:00",
+    "requires_association": false,
+    "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens, achieving notable performance on specific benchmark tests.",
+    "importance": 4
+  },
+  "cf5dea56fd344387ef3777e8881413eb77ed4f21": {
+    "id": "cf5dea56fd344387ef3777e8881413eb77ed4f21",
+    "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+    "description": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
+    "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+    "source": "MarkTechPost",
+    "category": "research",
+    "published": "2026-12-27T06:28:19+00:00",
+    "requires_association": false,
+    "summary": "Nine AI code review tools, including Cubic, Copilot, and CodeRabbit, were ranked based on independent tests, with Cubic emerging as the top choice.",
+    "importance": 3
+  },
+  "2b1e9dcd60c5c9c0bd64f3cb99fab09c8d5db5be": {
+    "id": "2b1e9dcd60c5c9c0bd64f3cb99fab09c8d5db5be",
+    "title": "Meet Orion: A New Superhuman Optimization Software",
+    "description": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
+    "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+    "source": "MarkTechPost",
+    "category": "research",
+    "published": "2026-12-27T05:43:54+00:00",
+    "requires_association": false,
+    "summary": "Orion, a mathematical optimization solver, claims to outperform unnamed commercial solvers in early stages, particularly for linear problems, without relying on large language models.",
+    "importance": 3
+  },
+  "7ae5d5093d752f77148182d20e5ace6f61412d32": {
+    "id": "7ae5d5093d752f77148182d20e5ace6f61412d32",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "description": "",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "source": "DeepMind Blog",
+    "category": "research",
+    "published": "2026-12-27T14:50:31+00:00",
+    "requires_association": false,
+    "summary": "Gemini has implemented dedicated cryptanalysis safeguards to protect its users' sensitive data from unauthorized access and potential hacking attempts.",
+    "importance": 3
+  },
+  "2439b5d51133b30269eae5c30861d429c25c1b82": {
+    "id": "2439b5d51133b30269eae5c30861d429c25c1b82",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "description": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 203 # Comments: 127",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-27T13:29:24+00:00",
+    "requires_association": false,
+    "summary": "Nvidia's AI chips now occupy around 6-9% of the world's EUV (extreme ultraviolet) lithography capacity, up from 1% in 2023.",
+    "importance": 3
+  },
+  "d796101a652659e8ed8b6c789aa902e67e79005e": {
+    "id": "d796101a652659e8ed8b6c789aa902e67e79005e",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "description": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 382 # Comments: 216",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-27T09:16:39+00:00",
+    "requires_association": false,
+    "summary": "Japan's word of the year is \"gyurareru,\" a term that describes losing one's job to automation, particularly artificial intelligence.",
+    "importance": 2
+  },
+  "acd902f271f8f23329fdaaedf297fcb25118f1cd": {
+    "id": "acd902f271f8f23329fdaaedf297fcb25118f1cd",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "description": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 116 # Comments: 59",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-27T04:46:00+00:00",
+    "requires_association": false,
+    "summary": "Intel's D270 GPU is now software-ready for deployment with evolving AI models, marking a significant step forward in its AI computing capabilities.",
+    "importance": 2
+  },
+  "ca76c4c363a986fc5433f8ac5d86e2df403606c4": {
+    "id": "ca76c4c363a986fc5433f8ac5d86e2df403606c4",
+    "title": "US bill would require identity checks to download certain AI models",
+    "description": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 134 # Comments: 73",
+    "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-26T23:38:35+00:00",
+    "requires_association": false,
+    "summary": "A proposed US bill would mandate identity checks for individuals downloading certain AI models, raising concerns about data privacy and security.",
+    "importance": 2
+  },
+  "cba9a4f4f7ff15f13d9c03e9fe1e649ea5e3ea24": {
+    "id": "cba9a4f4f7ff15f13d9c03e9fe1e649ea5e3ea24",
+    "title": "Ask HN: How are you hoping to build a business in the AI era?",
+    "description": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 209 # Comments: 337",
+    "link": "https://news.ycombinator.com/item?id=51063812",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-26T17:23:59+00:00",
+    "requires_association": false,
+    "summary": "A solo hacker hopes to build a business in the AI era by finding a solution to the challenges and opportunities presented by rapidly advancing artificial intelligence technology.",
+    "importance": 2
+  },
+  "2f7888b38015f388ba85280c93628bd45a754f6b": {
+    "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
+    "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+    "description": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 76 # Comments: 14",
+    "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "source": "Hacker News",
+    "category": "community",
+    "published": "2026-12-25T14:59:14+00:00",
+    "requires_association": false,
+    "summary": "A developer has created an AI model that generates human-like responses to questions about AI development, using a large language model appendix.",
+    "importance": 2
   }
 }
